@@ -43,6 +43,7 @@ Visual Studio Code üzerinden Command Palette kullanılarak kolayca oluşturabil
 3.Ortam türü olarak seç:
 Venv
 4.Python versiyonunu seç
+
 **Ortamı Aktifleştirme**
 Windows:
 
@@ -51,6 +52,7 @@ venv\Scripts\activate
 Mac / Linux:
 
 source venv/bin/activate
+
 **Bağımlılıkları Yükleme**
 pip freeze requirements.txt
 
