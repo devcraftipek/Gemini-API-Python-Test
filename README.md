@@ -1,9 +1,6 @@
 
 # Gemini API Python Demo
 
-Bash
-pip freeze > requirements.txt
-
 Bu proje, Google Gemini API kullanarak Python ile basit bir içerik üretme örneğidir.
 
 **Özellikler**
@@ -36,7 +33,26 @@ Bu nedenle bu örnekte, hızlı prototipleme ve öğrenme sürecine uygun bir mo
 
 <img width="1207" height="86" alt="Ek Açıklama 2026-04-09 160225" src="https://github.com/user-attachments/assets/5a03eba6-429b-4842-83b3-b15e93ce066d" />
 
+**Sanal Ortam (Virtual Environment) Oluşturma**
 
+Projede bağımlılıkları izole etmek için bir sanal ortam (venv) oluşturulmuştur.
+
+Visual Studio Code üzerinden Command Palette kullanılarak kolayca oluşturabilirsiniz:
+1.Command Palette
+2.Python: Create Environment
+3.Ortam türü olarak seç:
+Venv
+4.Python versiyonunu seç
+**Ortamı Aktifleştirme**
+Windows:
+
+venv\Scripts\activate
+
+Mac / Linux:
+
+source venv/bin/activate
+**Bağımlılıkları Yükleme**
+pip freeze requirements.txt
 
 **Not**
 
